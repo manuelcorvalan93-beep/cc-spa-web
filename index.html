@@ -10,8 +10,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="contact.css?v=2">
+  <link rel="stylesheet" href="contact.css?v=3">
 <link rel="stylesheet" href="brand.css?v=1">
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -131,15 +132,15 @@
             </a>
           </div>
         </div>
-        <form id="contact-form" action="https://formsubmit.co/contacto@cycindustrialspa.cl" method="POST">
-          <input type="hidden" name="_subject" value="Nueva consulta desde la web de C&C SpA">
-          <input type="hidden" name="_template" value="table">
-          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-          <label for="name">Nombre</label><input id="name" name="name" placeholder="Tu nombre" required>
-          <label for="email">Correo electrónico</label><input id="email" name="email" type="email" placeholder="correo@empresa.cl" required>
-          <label for="message">¿En qué podemos ayudarte?</label><textarea id="message" name="message" rows="4" placeholder="Cuéntanos brevemente sobre tu proyecto..." required></textarea>
-          <button class="button button-primary" type="submit">Enviar consulta <span>↗</span></button>
-          <p class="form-feedback" id="form-feedback" aria-live="polite">Utilizaremos tus datos para responder a tu consulta.</p>
+        <form id="contact-form" action="https://cyc-contacto.manuel-corvalan93.workers.dev/contacto" method="POST">
+          <input type="text" name="_honey" hidden aria-hidden="true" tabindex="-1" autocomplete="off" style="display:none">
+          <label for="name">Nombre</label><input id="name" name="name" placeholder="Tu nombre" autocomplete="name" minlength="2" maxlength="120" required>
+          <label for="email">Correo electrónico</label><input id="email" name="email" type="email" placeholder="correo@empresa.cl" autocomplete="email" maxlength="254" required>
+          <label for="message">¿En qué podemos ayudarte?</label><textarea id="message" name="message" rows="4" placeholder="Cuéntanos brevemente sobre tu proyecto..." maxlength="4000" required></textarea>
+          <div class="cf-turnstile" data-sitekey="0x4AAAAAAHOZUlOAcEwMuYyV" data-action="contacto" data-language="es" data-theme="light" data-size="compact"></div>
+          <button class="button button-primary" type="submit" disabled>Enviar consulta <span>↗</span></button>
+          <p class="form-feedback" id="form-feedback" role="status" aria-live="polite" aria-atomic="true">Utilizaremos tus datos para responder a tu consulta.</p>
+          <noscript><p>Activa JavaScript para enviar el formulario o escríbenos a <a href="mailto:contacto@cycindustrialspa.cl">contacto@cycindustrialspa.cl</a>.</p></noscript>
         </form>
       </div>
     </section>
@@ -151,5 +152,6 @@
     <div class="footer-links"><span>© <span id="year"></span> C&C SpA.</span><a href="admin.html">Acceso propietario</a></div>
   </footer>
   <script src="script.js?v=contacto-v2"></script><script src="catalog.js"></script><script src="projects.js"></script>
+  <script src="contact-form.js?v=1"></script>
 </body>
 </html>

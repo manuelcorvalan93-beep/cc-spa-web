@@ -11,3 +11,11 @@
 .contact-whatsapp .contact-method-label, .contact-whatsapp .contact-method-arrow { color:#27633c; }
 .contact-whatsapp:hover, .contact-whatsapp:focus-visible { background:#c9ebd3; border-color:#5e9d75; }
 @media(max-width:760px){ .contact-methods { margin-top:24px; margin-bottom:10px; max-width:none; } .contact-method{padding:14px 16px} .contact-grid{gap:36px} }
+
+/* Estado de envío y verificación de seguridad. */
+#contact-form { min-width:0; }
+#contact-form .cf-turnstile { margin-top:10px; }
+#contact-form button:disabled { opacity:.65; cursor:not-allowed; transform:none; }
+#contact-form .form-feedback { font-size:12px; line-height:1.5; }
+#contact-form .form-feedback[data-state="success"] { color:#22633a; font-weight:600; }
+#contact-form .form-feedback[data-state="error"] { color:#a72c2c; font-weight:600; }
