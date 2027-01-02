@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' blob: data: https://raw.githubusercontent.com; connect-src https://api.github.com; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Administración | C&amp;C SpA</title>
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<header class="admin-header"><a class="brand" href="index.html"><strong>C<span>&amp;</span>C</strong><span>SpA · Administración</span></a><a class="public-link" href="proyectos.html">Ver galería ↗</a></header>
+<main>
+<section id="login" class="login shell">
+  <h1>Acceso propietario</h1>
+  <p>Administra las fotografías y los trabajos publicados desde tu celular.</p>
+  <form id="login-form" autocomplete="off">
+    <label for="owner">Usuario u organización de GitHub</label><input id="owner" placeholder="tuusuario" required autocapitalize="none" spellcheck="false">
+    <label for="repo">Repositorio</label><input id="repo" placeholder="cc-spa-web" required autocapitalize="none" spellcheck="false">
+    <label for="branch">Rama de publicación</label><input id="branch" value="main" required autocapitalize="none" spellcheck="false">
+    <label for="token">Clave de acceso de GitHub (token)</label><input id="token" type="password" placeholder="github_pat_…" autocomplete="off" required autocapitalize="none" spellcheck="false">
+    <a href="https://github.com/settings/personal-access-tokens/new?name=C%26C+Galeria&contents=write&expires_in=30" target="_blank" rel="noopener noreferrer">Crear clave de acceso en GitHub ↗</a>
+    <details><summary>¿Cómo creo mi clave?</summary><ol><li>Abre el enlace e inicia sesión en GitHub.</li><li>En Repository access, selecciona Only select repositories y tu repositorio.</li><li>En Permissions → Repository permissions, deja Contents en Read and write. No otorgues otros permisos.</li><li>Genera la clave, cópiala y pégala aquí. No la compartas.</li></ol><p>El panel conserva la clave únicamente en memoria durante esta sesión; no la guarda en archivos ni en el navegador de forma persistente.</p></details>
+    <button class="primary" type="submit">Ingresar al panel</button>
+    <p class="status" id="login-status" role="status"></p>
+  </form>
+</section>
+
+<section id="dashboard" hidden>
+  <div class="dashboard-heading"><div><p class="small-label" id="identity"></p><h1>Mis trabajos</h1><p>Publica tus proyectos y actualiza la galería.</p></div><button type="button" id="logout" class="secondary">Cerrar sesión</button></div>
+  <p id="notice" role="status" class="notice" hidden></p>
+  <div class="workspace">
+    <section class="shell list-panel">
+      <div class="panel-heading"><h2>Proyectos</h2><button type="button" id="new-project" class="primary">+ Nuevo trabajo</button></div>
+      <div id="project-list"></div>
+    </section>
+    <section class="shell editor-panel" id="editor" hidden>
+      <div class="panel-heading"><h2 id="editor-title">Nuevo trabajo</h2><button type="button" id="cancel" class="secondary">Cancelar</button></div>
+      <form id="project-form">
+        <label for="title">Nombre del trabajo</label><input id="title" maxlength="100" required placeholder="Ej.: Fabricación de estructura">
+        <label for="category">Categoría</label><select id="category" required><option value="estructuras">Estructuras metálicas</option><option value="mecanica">Mecánica industrial</option><option value="montaje">Montaje y mantenimiento</option></select>
+        <label for="description">Descripción</label><textarea id="description" rows="4" maxlength="1500" placeholder="Describe el trabajo realizado…"></textarea>
+        <div class="upload-area">
+          <label for="files" class="upload-label">+ Seleccionar fotografías</label>
+          <input id="files" type="file" accept="image/*" multiple>
+          <p>Selecciona varias fotos de tu celular. Se reducirán automáticamente para que la web cargue rápido (hasta 12 por proyecto).</p>
+        </div>
+        <div id="previews" class="previews"></div>
+        <p class="helper">La primera foto será la portada. Puedes cambiarla, quitar fotos o agregar más.</p>
+        <div class="actions"><button type="submit" id="publish" class="primary">Publicar trabajo</button><button type="button" id="delete-project" class="danger" hidden>Eliminar trabajo</button></div>
+        <p class="status" id="edit-status" role="status"></p>
+      </form>
+    </section>
+  </div>
+</section>
+</main>
+<script src="catalog.js"></script><script src="admin.js"></script>
+</body>
+</html>

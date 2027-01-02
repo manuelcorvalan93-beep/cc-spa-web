@@ -96,9 +96,9 @@
         <p>Un espacio para mostrar trabajos, procesos y resultados de C&C SpA.</p>
       </div>
       <div class="project-grid">
-        <a class="project-placeholder project-large project-link" href="proyectos.html#destacados"><div class="placeholder-symbol">↗</div><span>PROYECTOS DESTACADOS</span><small>Ver trabajos y fotografías</small></a>
-        <a class="project-placeholder project-link" href="proyectos.html#estructuras"><div class="placeholder-symbol">↗</div><span>ESTRUCTURAS METÁLICAS</span><small>Ver galería de trabajos</small></a>
-        <a class="project-placeholder project-link" href="proyectos.html#mecanica"><div class="placeholder-symbol">↗</div><span>MECÁNICA INDUSTRIAL</span><small>Ver galería de trabajos</small></a>
+        <a class="project-placeholder project-large project-link" href="proyectos.html#destacados" data-cover="todos"><div class="placeholder-symbol">↗</div><span>PROYECTOS DESTACADOS</span><small>Ver trabajos y fotografías</small></a>
+        <a class="project-placeholder project-link" href="proyectos.html#estructuras" data-cover="estructuras"><div class="placeholder-symbol">↗</div><span>ESTRUCTURAS METÁLICAS</span><small>Ver galería de trabajos</small></a>
+        <a class="project-placeholder project-link" href="proyectos.html#mecanica" data-cover="mecanica"><div class="placeholder-symbol">↗</div><span>MECÁNICA INDUSTRIAL</span><small>Ver galería de trabajos</small></a>
       </div>
       <a class="button button-primary gallery-more" href="proyectos.html">Ver todos los trabajos <span>↗</span></a>
     </section>
@@ -111,13 +111,16 @@
     <section class="contact section" id="contacto">
       <div class="section-kicker">04 — CONTACTO</div>
       <div class="contact-grid">
-        <div><h2>Conversemos.</h2><p class="lead">Cuéntanos qué necesitas y revisemos cómo podemos ayudarte.</p><p class="contact-hint">Completa el formulario. Por ahora, los datos de contacto están pendientes de incorporar.</p></div>
-        <form id="contact-form">
+        <div><h2>Conversemos.</h2><p class="lead">Cuéntanos qué necesitas y revisemos cómo podemos ayudarte.</p><p class="contact-hint">Completa el formulario y cuéntanos sobre tu proyecto. Recibiremos tu consulta en nuestro correo.</p></div>
+        <form id="contact-form" action="https://formsubmit.co/jcorvat2023@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="Nueva consulta desde la web de C&C SpA">
+          <input type="hidden" name="_template" value="table">
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
           <label for="name">Nombre</label><input id="name" name="name" placeholder="Tu nombre" required>
           <label for="email">Correo electrónico</label><input id="email" name="email" type="email" placeholder="correo@empresa.cl" required>
           <label for="message">¿En qué podemos ayudarte?</label><textarea id="message" name="message" rows="4" placeholder="Cuéntanos brevemente sobre tu proyecto..." required></textarea>
-          <button class="button button-primary" type="submit">Preparar consulta <span>↗</span></button>
-          <p class="form-feedback" id="form-feedback" aria-live="polite">El formulario se habilitará para envío cuando agreguemos el correo de la empresa.</p>
+          <button class="button button-primary" type="submit">Enviar consulta <span>↗</span></button>
+          <p class="form-feedback" id="form-feedback" aria-live="polite">Utilizaremos tus datos para responder a tu consulta.</p>
         </form>
       </div>
     </section>
@@ -126,8 +129,8 @@
   <footer class="footer">
     <a class="brand brand-footer" href="#inicio"><span class="brand-mark">C<span>&</span>C</span><span class="brand-name">C&C <b>SpA</b><small>INGENIERÍA · INDUSTRIA</small></span></a>
     <p>Soluciones industriales con compromiso y calidad.</p>
-    <span>© <span id="year"></span> C&C SpA. Todos los derechos reservados.</span>
+    <div class="footer-links"><span>© <span id="year"></span> C&C SpA.</span><a href="admin.html">Acceso propietario</a></div>
   </footer>
-  <script src="script.js"></script>
+  <script src="script.js"></script><script src="catalog.js"></script><script src="projects.js"></script>
 </body>
 </html>

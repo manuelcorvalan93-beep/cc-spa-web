@@ -17,8 +17,3 @@ nav.querySelectorAll('a').forEach(link => {
 
 document.getElementById('year').textContent = new Date().getFullYear();
 
-document.getElementById('contact-form').addEventListener('submit', event => {
-  event.preventDefault();
-  document.getElementById('form-feedback').textContent =
-    'Formulario de demostración: falta configurar el correo o servicio de recepción para enviar consultas.';
-});

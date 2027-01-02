@@ -9,11 +9,13 @@
 <main><section class="portfolio-hero"><p class="eyebrow"><span></span> C&C SPA · EXPERIENCIA EN TERRENO</p><h1>Nuestros <em>trabajos.</em></h1><p>Una selección de proyectos, fabricación, montajes y servicios industriales.</p><a class="back-link" href="index.html#proyectos">← Volver al inicio</a></section>
 <section class="portfolio section" id="destacados"><div class="portfolio-topline"><div><div class="section-kicker">PORTAFOLIO</div><h2>Galería de <span>proyectos.</span></h2></div><p>Selecciona una categoría para revisar los trabajos.</p></div>
 <div class="filter-bar"><button class="filter-button active" data-filter="todos">Todos</button><button class="filter-button" data-filter="estructuras">Estructuras metálicas</button><button class="filter-button" data-filter="mecanica">Mecánica industrial</button><button class="filter-button" data-filter="montaje">Montaje y mantenimiento</button></div>
-<div class="portfolio-grid" id="portfolio-grid">
-<!-- Para agregar fotos: crea la carpeta images, copia allí las fotos y cambia cada bloque photo-empty por un elemento img. Ver LEEME.txt. -->
-<article class="portfolio-card" data-category="estructuras" id="estructuras"><div class="portfolio-photo photo-empty"><span>＋</span><small>Agregar foto de estructura</small></div><div class="portfolio-card-info"><span>ESTRUCTURAS METÁLICAS</span><h3>Proyecto de estructura metálica</h3><p>Reemplaza este espacio con una fotografía y descripción del trabajo.</p></div></article>
-<article class="portfolio-card" data-category="mecanica" id="mecanica"><div class="portfolio-photo photo-empty"><span>＋</span><small>Agregar foto de mecánica</small></div><div class="portfolio-card-info"><span>MECÁNICA INDUSTRIAL</span><h3>Servicio de mecánica industrial</h3><p>Reemplaza este espacio con una fotografía y descripción del trabajo.</p></div></article>
-<article class="portfolio-card" data-category="montaje"><div class="portfolio-photo photo-empty"><span>＋</span><small>Agregar foto de montaje</small></div><div class="portfolio-card-info"><span>MONTAJE Y MANTENIMIENTO</span><h3>Montaje o mantenimiento</h3><p>Reemplaza este espacio con una fotografía y descripción del trabajo.</p></div></article>
-</div><p class="portfolio-tip"><strong>Consejo:</strong> agrega fotografías reales y verifica que tienes autorización para mostrar cada trabajo.</p></section></main>
-<footer class="footer"><a class="brand brand-footer" href="index.html#inicio"><span class="brand-mark">C<span>&</span>C</span><span class="brand-name">C&C <b>SpA</b><small>INGENIERÍA · INDUSTRIA</small></span></a><p>Soluciones industriales con compromiso y calidad.</p><span>© <span id="year"></span> C&C SpA. Todos los derechos reservados.</span></footer>
-<script src="script.js"></script><script src="projects.js"></script></body></html>
+<div id="gallery-status" class="gallery-status" role="status">Cargando trabajos…</div>
+<div class="portfolio-grid" id="portfolio-grid"></div>
+<dialog id="photo-dialog" class="photo-dialog" aria-label="Fotografías del proyecto">
+  <div class="photo-dialog-top"><h3 id="photo-title"></h3><button id="photo-close" aria-label="Cerrar galería">×</button></div>
+  <img id="photo-full" alt="">
+  <div class="photo-dialog-nav"><button id="photo-prev" aria-label="Foto anterior">← Anterior</button><span id="photo-count"></span><button id="photo-next" aria-label="Foto siguiente">Siguiente →</button></div>
+</dialog>
+</section></main>
+<footer class="footer"><a class="brand brand-footer" href="index.html#inicio"><span class="brand-mark">C<span>&</span>C</span><span class="brand-name">C&C <b>SpA</b><small>INGENIERÍA · INDUSTRIA</small></span></a><p>Soluciones industriales con compromiso y calidad.</p><div class="footer-links"><span>© <span id="year"></span> C&C SpA.</span><a href="admin.html">Acceso propietario</a></div></footer>
+<script src="script.js"></script><script src="catalog.js"></script><script src="projects.js"></script></body></html>
