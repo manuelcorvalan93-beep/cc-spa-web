@@ -1,0 +1,28 @@
+/* Identidad visual de Servicios Industriales C&C SpA */
+.brand.brand-industrial{display:inline-flex;align-items:center;gap:10px;flex-shrink:0;text-decoration:none;color:#1d718f;line-height:1.1}
+.brand-industrial .brand-emblem{position:relative;display:block;flex:0 0 auto;width:88px;aspect-ratio:1190/678;overflow:hidden;background:#fff;border-radius:4px}
+.brand-industrial .brand-emblem img{position:absolute;display:block;width:172.101%;max-width:none;height:auto;left:-29.412%;top:-45.723%;clip-path:polygon(0 0,100% 0,100% 53.7%,39.5% 53.7%,39.5% 100%,0 100%);}
+.brand-industrial .brand-lockup{display:flex;flex-direction:column;gap:4px;white-space:nowrap}
+.brand-industrial .brand-wordmark{font:800 28px/1 "Barlow Condensed",Arial,sans-serif;letter-spacing:-.8px;color:#1d718f}
+.brand-industrial .brand-wordmark .brand-amp{color:#498d79}
+.brand-industrial .brand-caption{font:650 11px/1.25 Inter,Arial,sans-serif;color:#526e79;letter-spacing:.25px}
+.brand-footer.brand-industrial .brand-wordmark{color:#fff}
+.brand-footer.brand-industrial .brand-caption{color:#dce7eb}
+.brand-footer.brand-industrial .brand-wordmark .brand-amp{color:#a4e1bb}
+.admin-header .brand-industrial .brand-wordmark{font-family:system-ui,Arial,sans-serif}
+@media (min-width:761px) and (max-width:1000px){
+  .site-header{padding-inline:4vw}
+  .main-nav{gap:18px}
+}
+@media (max-width:760px){
+  .brand-industrial .brand-emblem{width:70px}
+  .brand-industrial .brand-wordmark{font-size:25px}
+  .brand-industrial .brand-caption{font-size:10px}
+  .brand.brand-industrial{gap:8px}
+}
+@media (max-width:380px){
+  .brand-industrial .brand-emblem{width:60px}
+  .brand-industrial .brand-wordmark{font-size:22px}
+  .brand-industrial .brand-caption{font-size:9px}
+  .admin-header .public-link{font-size:11px}
+}
