@@ -1,0 +1,13 @@
+/* Canales de contacto de C&C SpA */
+.contact-details { min-width:0; }
+.contact-methods { display:grid; gap:10px; margin-top:32px; max-width:490px; }
+.contact-method { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:2px 16px; align-items:center; border:1px solid #d5e1e6; padding:16px 18px; background:#fff; color:var(--ink,#17242c); min-height:76px; transition:background .2s,border-color .2s; }
+.contact-method-label { grid-column:1; font-size:11px; letter-spacing:.8px; font-weight:700; color:#477286; text-transform:uppercase; }
+.contact-method strong { grid-column:1; font-size:15px; font-weight:650; line-height:1.5; overflow-wrap:anywhere; }
+.contact-method-arrow { grid-column:2; grid-row:1/3; font-size:21px; color:#287e9c; }
+.contact-method:hover, .contact-method:focus-visible { border-color:#398eaa; background:#f1f9fc; }
+.contact-method:focus-visible { outline:3px solid #74b9d1; outline-offset:3px; }
+.contact-whatsapp { border-color:#a8d7b5; background:#dcf3e2; }
+.contact-whatsapp .contact-method-label, .contact-whatsapp .contact-method-arrow { color:#27633c; }
+.contact-whatsapp:hover, .contact-whatsapp:focus-visible { background:#c9ebd3; border-color:#5e9d75; }
+@media(max-width:760px){ .contact-methods { margin-top:24px; margin-bottom:10px; max-width:none; } .contact-method{padding:14px 16px} .contact-grid{gap:36px} }
